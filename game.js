@@ -60,6 +60,7 @@ function draw() {
   const { round: r, lang } = state, t = TEXT[lang], step = r?.step ?? 'start';
   const s = screens[step](t, r, r && category(r.category)[lang], r && word(r)[lang]);
   document.documentElement.lang = lang;
+  document.documentElement.dataset.screen = step === 'look' && !open ? 'handover' : step === 'look' ? 'secret' : step;
   for (const el of document.querySelectorAll('[data-text]')) el.textContent = t[el.dataset.text];
   for (const id of ['turn', 'lead', 'big', 'note', 'go']) $(id).textContent = s[id] ?? '';
   $('big').style.setProperty('--len', Math.max(6, ...s.big.split(/[ -]/).map(w => w.length)));

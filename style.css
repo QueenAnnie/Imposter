@@ -7,6 +7,13 @@
   color-scheme: light;
 }
 
+/* Teal means the word is hidden and the phone is safe to hand over.
+   The word and imposter screens must share one colour, or a glow on someone's face gives it away. */
+:root[data-screen="handover"] {
+  --c: #ffce2b;
+  --bg: #0f6f69; --ground: #0a5450; --fg: #fff; --pop: #ffce2b; --ink: #221a05;
+}
+
 html, body { block-size: 100%; }
 html { background: var(--bg); }
 body { margin: 0; color: var(--fg); font: 500 1.125rem/1.4 var(--body); -webkit-text-size-adjust: 100%; }
