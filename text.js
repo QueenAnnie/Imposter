@@ -20,7 +20,7 @@ const TEXT = {
     categoryIs: 'Die kategorie is', private: 'Maak seker niemand anders kyk nie.', showWord: 'Wys woord',
     wordIs: 'Die geheime woord is', quiet: 'Moenie dit hardop sê nie.', pass: 'Gee die foon aan', hide: 'Steek woord weg',
     youAre: 'Jy is die', blend: 'Speel saam. Moenie uitgevang word nie.',
-    firstClue: 'Eerste leidraad van', clues: 'Gaan om die kring. Elkeen sê een woord as leidraad vir die geheime woord.', ready: 'Gereed om te stem',
+    firstClue: 'Eerste leidraad van', clues: 'Beweeg kloksgewys. Elkeen sê een woord as leidraad vir die geheime woord.', ready: 'Gereed om te stem',
     timeTo: 'Dis tyd om te', vote: 'Stem', point: 'Tel tot drie, dan wys almal na hulle verdagte.', reveal: 'Wys die skurk',
     imposterWas: 'Die skurk was', guess: 'Uitgevang? Skurk, raai nou die woord en jy kan steeds wen.', showTheWord: 'Wys die woord',
     wordWas: 'Die geheime woord was', wasImposter: n => `Speler ${n} was die skurk.`, again: 'Speel weer', change: 'Verander opstelling',
