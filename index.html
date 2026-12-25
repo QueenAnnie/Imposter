@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Imposter word game</title>
+<meta name="claude:search" content="Imposter, a party word game played by passing one phone around. Everyone secretly sees the same word except the imposter, then gives clues and votes on who is bluffing. Plays in English or Afrikaans. Bright yellow with cartoon suspects, one wearing a mask. Similar to Undercover, Spyfall or The Chameleon.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="top">
+    <p id="turn"></p>
+    <fieldset id="language" aria-label="Language / Taal" hidden>
+      <label lang="en"><input type="radio" name="language" id="lang-en" value="en">English</label>
+      <label lang="af"><input type="radio" name="language" id="lang-af" value="af">Afrikaans</label>
+    </fieldset>
+    <button type="button" id="quit" class="quiet" data-text="quit" hidden>Quit</button>
+  </div>
+
+  <div id="said" aria-live="polite">
+    <p id="lead"></p>
+    <h1 id="big">Imposter</h1>
+    <p id="note"></p>
+  </div>
+
+  <div id="count" role="group" aria-label="Number of players" hidden>
+    <button type="button" id="fewer" aria-label="One player fewer">&minus;</button>
+    <output id="players" aria-live="polite"></output>
+    <button type="button" id="more" aria-label="One player more">+</button>
+  </div>
+
+  <svg class="crew" viewBox="0 0 400 210" aria-hidden="true"></svg>
+
+  <div class="act">
+    <button type="button" id="go">Start game</button>
+    <button type="button" id="other" class="quiet" data-text="change" hidden>Change setup</button>
+  </div>
+</main>
+
+<dialog id="leave" aria-labelledby="leave-title">
+  <h1 id="leave-title" data-text="quitTitle">Quit this round?</h1>
+  <p data-text="quitNote">The word and the imposter will be thrown away.</p>
+  <form method="dialog">
+    <button value="stay" data-text="stay" autofocus>Keep playing</button>
+    <button value="quit" class="quiet" data-text="quitYes">Quit round</button>
+  </form>
+</dialog>
+
+<script src="words.js"></script>
+<script src="text.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
