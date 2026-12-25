@@ -14,7 +14,7 @@ const TEXT = {
     quit: 'Quit', quitTitle: 'Quit this round?', quitNote: 'The word and the imposter will be thrown away.', stay: 'Keep playing', quitYes: 'Quit round',
   },
   af: {
-    name: 'Skurk', tagline: 'Wie bluf?', howMany: 'Hoeveel spelers?', start: 'Begin speel',
+    name: 'Skurk', tagline: 'Wie kroek?', howMany: 'Hoeveel spelers?', start: 'Begin speel',
     players: 'Aantal spelers', fewer: 'Een speler minder', more: 'Een speler meer',
     player: n => `Speler ${n}`, turn: (n, all) => `Speler ${n} van ${all}`, category: c => `Kategorie: ${c}`,
     categoryIs: 'Die kategorie is', private: 'Maak seker niemand anders kyk nie.', showWord: 'Wys woord',
